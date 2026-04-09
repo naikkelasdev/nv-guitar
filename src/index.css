@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--color-background);
+  --color-on-background: var(--color-on-background);
+  --color-surface: var(--color-surface);
+  --color-on-surface: var(--color-on-surface);
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-primary-container: var(--color-primary-container);
+  --color-on-primary-container: var(--color-on-primary-container);
+  --color-secondary: var(--color-secondary);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-outline: var(--color-outline);
+  --color-outline-variant: var(--color-outline-variant);
+  --color-surface-container-lowest: var(--color-surface-container-lowest);
+  --color-surface-container-low: var(--color-surface-container-low);
+  --color-surface-container: var(--color-surface-container);
+  --color-surface-container-high: var(--color-surface-container-high);
+  --color-surface-container-highest: var(--color-surface-container-highest);
+  --color-on-surface-variant: var(--color-on-surface-variant);
+
+  --font-headline: "Epilogue", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+}
+
+@layer base {
+  .theme-main {
+    --color-background: #131313;
+    --color-on-background: #e5e2e1;
+    --color-surface: #131313;
+    --color-on-surface: #e5e2e1;
+    --color-primary: #f2ca50;
+    --color-on-primary: #3c2f00;
+    --color-primary-container: #d4af37;
+    --color-on-primary-container: #554300;
+    --color-secondary: #c8c6c5;
+    --color-on-secondary: #303030;
+    --color-outline: #99907c;
+    --color-outline-variant: #4d4635;
+    --color-surface-container-lowest: #0e0e0e;
+    --color-surface-container-low: #1c1b1b;
+    --color-surface-container: #201f1f;
+    --color-surface-container-high: #2a2a2a;
+    --color-surface-container-highest: #353534;
+    --color-on-surface-variant: #d0c5af;
+  }
+
+  .theme-admin {
+    --color-background: #f8f9fa;
+    --color-on-background: #191c1d;
+    --color-surface: #f8f9fa;
+    --color-on-surface: #191c1d;
+    --color-primary: #735c00;
+    --color-on-primary: #ffffff;
+    --color-primary-container: #d4af37;
+    --color-on-primary-container: #554300;
+    --color-secondary: #6d5d2f;
+    --color-on-secondary: #ffffff;
+    --color-outline: #7f7663;
+    --color-outline-variant: #d0c5af;
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #f3f4f5;
+    --color-surface-container: #edeeef;
+    --color-surface-container-high: #e7e8e9;
+    --color-surface-container-highest: #e1e3e4;
+    --color-on-surface-variant: #4d4635;
+  }
+
+  body {
+    @apply bg-background text-on-surface font-body;
+    min-height: max(884px, 100dvh);
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
